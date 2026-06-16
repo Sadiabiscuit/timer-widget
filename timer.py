@@ -19,6 +19,7 @@ LIGHT_PINK = "#FFB6C1"
 GOLD = "#D4AF37"
 WHITE = "#FFFFFF"
 CARD_BG = "#2A1A22"
+LIGHT_GOLD = "#F1E5AC"
 
 QUOTES = ["Don't Chase, Attract.", "What belongs to you will simply find you.",
           "This too shall pass!", "Hope is a good thing and no good thing ever dies",
@@ -111,3 +112,21 @@ def timer_done():
     timer_running = False
     new_quote = get_next_quote(all_quotes)
     quote_label.configure(text=new_quote)
+
+quote_label = ctk.CTkLabel(
+    app,
+    text = all_quotes[0],
+    font = ("Georgia", 13, "italic"),
+    text_color = LIGHT_GOLD,
+    wraplength=360,
+    justify = "center"
+)
+quote_label.pack(pady=(28, 4))
+
+title_label = ctk.CTkLabel(
+    app,
+    text="✿ focus timer ✿",
+    font=("Georgia", 18, "bold"),
+    text_color=LIGHT_PINK
+)
+title_label.pack(pady=(0, 16))
